@@ -1,8 +1,11 @@
-ot_a_do_b = 8
-ot_a_do_g = 10
-ot_d_do_g = 15
-ot_g_do_b = 11
-ot_v_do_g = 17
+a_do_b = 8
+a_do_g = 10
+d_do_g = 15
+g_do_b = 11
+v_do_g = 17
 
 
-ot_d_do_v1 = 
+d_do_v1 = a_do_b + d_do_g + v_do_g
+a_g_b = a_do_g + g_do_b #расстояние от а до б через г
+d_do_v2 = d_do_v1 - a_g_b
+
