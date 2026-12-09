@@ -1,0 +1,18 @@
+import random
+
+num = random.randint(1,100)
+pravilno = False
+count = 0
+
+while pravilno == False:
+    ugadanoe = int(input('ведите число: '))
+    if ugadanoe < num:
+        print('Ваше число меньше!')
+        count += 1
+    elif ugadanoe > num:
+        print('Ваше число больше!')
+        count += 1
+    else:
+        pravilno = True
+print('Правильно! Загадано было число: ', num)
+print('Количество попыток:', count)
