@@ -1,0 +1,10 @@
+names = (input(' Введите имя участника: '))
+count = 0
+est_Alex = False
+while names != 'Левон':
+    if est_Alex:
+        count += 1
+    if names == 'Александра':
+        est_Alex = True
+    names = (input(' Введите имя участника: '))
+print(count)
