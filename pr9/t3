@@ -1,0 +1,16 @@
+cost = int(input())
+count = 0
+while 0 < cost:
+    if cost >= 25:
+        cost -= 25
+        count += 1
+    if cost >= 10:
+        cost -= 10
+        count += 1
+    if cost >= 5:
+        cost -= 5
+        count += 1
+    if cost >= 1:
+        cost -= 1
+        count += 1
+print('Минимальное количество монет для оплаты: ', count)
