@@ -1,5 +1,7 @@
 a = int(input('Введите число'))
 b = int(input("Введите второе число, которое будет больше первого"))
+is_prostoe = False
 
 for i in range(a, b+1):
-    
+    while i > 2:
+        
