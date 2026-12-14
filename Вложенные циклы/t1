@@ -1,0 +1,8 @@
+size = 8
+for ryad in range(size):
+    for stolb in range(size):
+        if (ryad + stolb) % 2 == 0:
+            print("W", end=' ')
+        else:
+            print("B", end=' ')
+    print()
