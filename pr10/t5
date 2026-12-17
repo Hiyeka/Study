@@ -13,6 +13,6 @@ while True:
     input('Введи свой вопрос: ')
     print(random.choice(answers))
     one_more = input('Еще вопрос? (Да/нет)')
-    if one_more == 'нет':
+    if one_more == 'нет' or one_more !='да' :
         break
 print('Возвращайся, если возникнут вопросы!')
