@@ -1,0 +1,7 @@
+prices = [1500, 500, 2000, 3500, 1000, 4500]
+max_price = max(prices)
+min_price = min(prices)
+summa = sum(prices)
+print('Максимальная цена:', max_price)
+print('Минимальная цена:', min_price)
+print('Сумма цен:', summa)
