@@ -1,0 +1,10 @@
+marks = [5, 4, 3, 5, 2, 5, 4, 3, 5, 5]
+count5 = 0
+count2 = 0
+for i in marks:
+    if i == 5:
+        count5 += 1
+    if i == 2:
+        count2 += 1
+print('Количество пятерок:', count5)
+print('Количество двоек:', count2)
